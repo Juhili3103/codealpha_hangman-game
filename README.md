@@ -18,5 +18,5 @@ A simple, text-based Hangman game built in Python as part of the **CodeAlpha Pyt
 1. Make sure Python 3 is installed on your machine.
 2. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/CodeAlpha_HangmanGame.git](https://github.com/YOUR_USERNAME/CodeAlpha_HangmanGame.git)
-   cd CodeAlpha_HangmanGame
+   git clone https://github.com/Juhili3103/codealpha_hangman-game.git
+cd codealpha_hangman-game
